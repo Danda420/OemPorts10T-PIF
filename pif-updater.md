@@ -22,7 +22,7 @@ pif-updater -p /sdcard/Downloads/pif.json
 # or both simultaneously
 pif-updater -p /sdcard/Downloads/pif.json -k /sdcard/Downloads/keybox.xml
 ```
-or you can just implement an UI interface for importing these and execute the commands!
+or you can just implement an UI in settings for importing these and execute the commands!
 
 ## pif.json format
 ```json
